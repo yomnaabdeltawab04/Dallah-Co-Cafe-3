@@ -668,3 +668,87 @@ footer {
         font-size: 1.2rem;
     }
 }
+
+/* ===========================
+   Dark Mode Button
+   =========================== */
+.dark-mode-btn {
+    cursor: pointer;
+    background-color: #d4a574;
+    border: none;
+    border-radius: 50%;
+    font-size: 1.4rem;
+    padding: 0.6rem 0.8rem;
+    transition: all 0.3s ease;
+    color: #2c1810;
+}
+
+.dark-mode-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(212, 165, 116, 0.4);
+}
+
+/* ===========================
+   Dark Mode Styles
+   =========================== */
+body.dark-mode {
+    background-color: #1c1c1c;
+    color: #f0f0f0;
+}
+
+body.dark-mode header,
+body.dark-mode footer {
+    background-color: #111;
+    color: #f0f0f0;
+}
+
+body.dark-mode nav ul li a {
+    color: #f0f0f0;
+}
+
+body.dark-mode nav ul li a:hover,
+body.dark-mode nav ul li a.active {
+    color: #d4a574;
+    background-color: rgba(212, 165, 116, 0.2);
+}
+
+body.dark-mode .hero::before {
+    background-color: rgba(0, 0, 0, 0.65);
+}
+
+body.dark-mode .feature-card,
+body.dark-mode .menu-item,
+body.dark-mode .contact-info,
+body.dark-mode .contact-form {
+    background-color: #222;
+    color: #f0f0f0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+body.dark-mode .feature-card p,
+body.dark-mode .menu-item-info p,
+body.dark-mode .about-text p,
+body.dark-mode .contact-info p,
+body.dark-mode .contact-form p {
+    color: #d0d0d0;
+}
+
+body.dark-mode .btn {
+    background-color: #d4a574;
+    color: #1c1c1c;
+    border: 2px solid #d4a574;
+}
+
+body.dark-mode .btn:hover {
+    background-color: transparent;
+    color: #d4a574;
+    box-shadow: 0 6px 20px rgba(212, 165, 116, 0.4);
+}
+
+/* ===========================
+   Smooth Transitions
+   =========================== */
+body, header, footer, .hero, .feature-card, .menu-item, .contact-info, .contact-form, .btn {
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+

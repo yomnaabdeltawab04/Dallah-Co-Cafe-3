@@ -1,0 +1,9 @@
+Title: Browser-Based AI Development Reflection
+
+For this exercise, I built a dark mode toggle feature for my home page that allows users to switch between light and dark themes using a moon/sun icon. I used a browser-based AI tool (GitHub Copilot Agent) and followed a micro-iteration workflow, breaking the feature into small, testable steps. Working in small steps felt natural, as it forced me to focus on one part of the code at a time, though it was initially slower than writing everything at once.
+
+During the process, I used AI self-review on three steps: checking the JavaScript toggle function, reviewing CSS dark-mode styles, and ensuring HTML button accessibility. The AI consistently caught missing features, such as saving the user preference to localStorage, missing transitions for smoother theme changes, and missing accessibility labels. However, it sometimes missed minor styling issues, which I identified and corrected myself.
+
+Comparing the browser tool to CLI workflow, I found the browser experience more visual and easier for step-by-step testing, while CLI tools are better for larger, repetitive tasks or quick file generation. Micro-iteration and self-review make the most sense for UI features, interactive components, and debugging, whereas for large batch updates or boilerplate code, a single prompt may be sufficient.
+
+Overall, the exercise helped me understand incremental development with AI. By stopping to review each step, I caught issues early, avoided compounding errors, and gained confidence in my code. The combination of micro-iteration and AI self-review proved to be a highly effective workflow for building features reliably and learning along the way.
